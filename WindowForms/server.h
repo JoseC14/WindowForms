@@ -1,3 +1,4 @@
 #pragma once
-
-void startServer();
+#include <Windows.h>
+void startServer(HWND hChat);
+SOCKET setupServer();
